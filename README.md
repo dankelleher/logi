@@ -3,6 +3,8 @@
 Fuzzy-find a cloud or kubernetes icon and copy it to the clipboard. One static
 binary; icons live inside it.
 
+<video src="https://github.com/dankelleher/logi/raw/main/assets/logi-demo.mp4" controls width="700"></video>
+
 ```
 $ logi lambda                   # AWS Lambda PNG on clipboard
 $ logi --px 128 pod             # render the k8s Pod hex at 128×128
