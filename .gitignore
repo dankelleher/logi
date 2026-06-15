@@ -1,0 +1,16 @@
+# Build output
+/target
+
+# Icon sources are downloaded at dev time via scripts/fetch-icons.sh
+# (not shipped — too large, vendor-attributed). The deduped + compressed
+# bundle that ships with the published crate lives at bundle/bundle.zst
+# and IS committed.
+/icons
+
+# macOS
+.DS_Store
+
+# Misc
+/tmp
+/out-tsc
+/node_modules

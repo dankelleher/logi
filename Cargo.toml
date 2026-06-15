@@ -1,0 +1,54 @@
+[package]
+name = "logi-icons"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Fuzzy-find a cloud or kubernetes icon and copy it to the clipboard. All icons (AWS, Azure, GCP, CNCF, Kubernetes) embedded in the binary."
+authors = ["Daniel Kelleher <dankelleher@yahoo.com>"]
+license = "MIT"
+repository = "https://github.com/dankelleher/logi"
+homepage = "https://github.com/dankelleher/logi"
+documentation = "https://github.com/dankelleher/logi#readme"
+readme = "README.md"
+keywords = ["icon", "aws", "kubernetes", "clipboard", "cli"]
+categories = ["command-line-utilities", "multimedia::images"]
+include = [
+    "src/**/*.rs",
+    "build.rs",
+    "bundle/bundle.zst",
+    "Cargo.toml",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+]
+
+[[bin]]
+name = "logi"
+path = "src/main.rs"
+
+[dependencies]
+# CLI parsing.
+clap = { version = "4.5", features = ["derive"] }
+# SVG parse + render to RGBA pixmap. resvg pulls in usvg and tiny-skia.
+resvg = "0.45"
+tiny-skia = "0.11"
+# Cross-platform clipboard with image + text support.
+arboard = "3.5"
+# Interactive selector (raw mode, arrow keys) on stderr.
+crossterm = "0.29"
+# Reading the tar inside the embedded zstd blob.
+tar = "0.4"
+# zstd via the official C binding (also used in build.rs for compression).
+zstd = { version = "0.13", default-features = false }
+anyhow = "1"
+
+[build-dependencies]
+walkdir = "2"
+tar = "0.4"
+zstd = { version = "0.13", default-features = false }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

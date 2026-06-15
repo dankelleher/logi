@@ -1,0 +1,64 @@
+logi — third-party icon attribution
+====================================
+
+This software bundles icon artwork from five upstream sources. The Rust source
+code is MIT-licensed (see LICENSE). The icon assets themselves remain the
+property of their respective owners and are subject to those owners' terms.
+By using this software you agree to abide by the upstream terms below.
+
+The icons are bundled solely to support the intended use case of building
+architecture diagrams, training materials, and documentation — the same uses
+the upstream vendors permit. If your use case falls outside that, consult the
+upstream terms directly.
+
+--------------------------------------------------------------------------
+1. AWS Architecture Icons
+--------------------------------------------------------------------------
+Source:   https://aws.amazon.com/architecture/icons/
+Trademarks of Amazon Web Services, Inc. or its affiliates.
+Permitted for use in architectural diagrams, training materials, and
+documentation per AWS's published icon usage guidelines.
+
+--------------------------------------------------------------------------
+2. Microsoft Azure Architecture Icons
+--------------------------------------------------------------------------
+Source:   https://learn.microsoft.com/en-us/azure/architecture/icons/
+Trademarks of Microsoft Corporation.
+Microsoft permits the use of these icons in architectural diagrams, training
+materials, and documentation. They may be copied, distributed, and displayed
+only for that permitted use unless granted explicit permission by Microsoft.
+
+--------------------------------------------------------------------------
+3. Google Cloud Icons
+--------------------------------------------------------------------------
+Source:   https://cloud.google.com/icons
+Trademarks of Google LLC.
+Provided for use in architectural diagrams, training materials, and
+documentation.
+
+--------------------------------------------------------------------------
+4. CNCF Project Artwork
+--------------------------------------------------------------------------
+Source:   https://github.com/cncf/artwork
+Licence:  CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+          and/or Apache-2.0 per project
+The icons of each CNCF project are the trademarks of their respective owners.
+"color" variants are bundled; "black", "white" and "mono" variants are not.
+
+--------------------------------------------------------------------------
+5. Kubernetes Resource Icons
+--------------------------------------------------------------------------
+Source:   https://github.com/kubernetes/community/tree/master/icons
+Licence:  Apache-2.0 or CC-BY-4.0 (user's choice)
+The Kubernetes logo is a registered trademark of The Linux Foundation.
+Only the "labeled" SVG variants under
+icons/svg/{resources,control_plane_components,infrastructure_components}/labeled/
+are bundled.
+
+--------------------------------------------------------------------------
+Removal / takedown
+--------------------------------------------------------------------------
+If you represent any of the vendors above and would prefer your icons not be
+distributed in this form, please open an issue at
+https://github.com/dankelleher/logi and the relevant icons will be removed
+from the next release.
